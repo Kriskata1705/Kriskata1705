@@ -1,7 +1,6 @@
 # Hi, I'm Kristiyan
 
-Software Engineering student at the Technical University of Sofia and studying Python at Telerik's Alpha Python Academy.
-
+Software Engineering student at the Technical University of Sofia, currently also in the Alpha Python program at Telerik Academy.
 ## Featured projects
 
 ### [Washy](https://github.com/Kriskata1705/Washy)
